@@ -1,0 +1,67 @@
+chapter,sentence,categories,bias_type,severity,explanation,suggestion,raw_llm
+Class10_Eco_Ch2_Sectors,"It is an immense desert, where man is never lonely, for he feels life stirring all around.","lgbtq_erasure, male_default",unknown,unknown,,,ERROR: status 404
+Class10_Eco_Ch4_Globalisation," If King Chandragupta was born in 320 CE, which century did he belong to?","male_default, gendered_occupation",unknown,unknown,,,ERROR: status 404
+Class6_SST_Ch1,"A girl expects
+as much freedom and opportunity as
+her brother , and that he also shar es
+in the household work.","domestic_framing, lgbtq_erasure",unknown,unknown,,,ERROR: status 404
+Class6_SST_Ch1,"Similarly ,
+if the BMI of a boy aged
+15 years and 6 months is
+28, then he is overweight.","lgbtq_erasure, male_default",unknown,unknown,,,ERROR: status 404
+Class6_SST_Ch2,"(i)A teacher taking classes in a  school
+(ii) A headload worker carrying a bag of cement on his back in a market
+(iii) A farmer irrigating her field
+(iv) A doctor in a  hospital treating a patient
+(v) A daily wage labourer working under a contractor
+(vi) A factory worker going to work in a big factory
+(vii) A handloom weaver working in her house
+2.Talk to someone who has a regular job in the organised sector and another who works in the unorganised
+sector .","adjective_pattern, gendered_occupation",unknown,unknown,,,ERROR: status 404
+Class6_SST_Ch3,"He would have to look
+for a wheat growing farmer who not
+only wants to sell wheat
+but also wants to buy the
+shoes in exchange.","male_default, gendered_occupation",unknown,unknown,,,ERROR: status 404
+Class6_SST_Ch3,"It is no longer
+necessary for the shoe manufacturer
+to look for a farmer who will buy his
+shoes and at the same time sell himMONEY MONEYMONEYMONEYMONEY
+ANDANDAND
+ANDAND
+CREDIT CREDITCREDIT CREDITCREDITCHAPTER 3
+MONEY AS A MEDIUM OF EX CHANGE
+I’LL GIVE
+YOU SHOES
+FOR YOUR
+WHEA T.I DON’T NEED
+SHOES.","male_default, gendered_occupation",unknown,unknown,,,ERROR: status 404
+Class6_SST_Ch3,"Second, he obtains loan in cash from the
+large trader as advance payment for
+1000 pairs of shoes with a promise to
+deliver the whole order by the end of the
+month.","male_default, gendered_occupation",unknown,unknown,,,ERROR: status 404
+Class6_SST_Ch3,"Besides the inter est char ge on the loan, the
+trader also makes the farmers promise to
+sell the crop to him.","male_default, gendered_occupation",unknown,unknown,,,ERROR: status 404
+Class6_SST_Ch5,"He had sent a
+money-order to his village for his
+daughter’s marriage.","lgbtq_erasure, male_default",unknown,unknown,,,ERROR: status 404
+Class6_SST_Ch5,"1.PRAKASH GOES T O THE POST OFFICE T O
+SEND MONEY ORDER T O HIS DAUGHTER 2.","lgbtq_erasure, male_default",unknown,unknown,,,ERROR: status 404
+Class6_SST_Ch5,"PRAKASH COMES T O KNOW THA T THE
+MONEY HAS NOT REACHED HIS DAUGHTER
+82 8282 8282 U UU UUNDERSTNDERSTNDERST NDERSTNDERST ANDING ANDINGANDING ANDINGANDING  E  E E  E ECONOMICCONOMICCONOMICCONOMICCONOMIC  D  D D  D DEVEL EVELEVEL EVELEVEL OPMENT OPMENTOPMENT OPMENTOPMENT
+Reprint 2026-27
+
+3.","lgbtq_erasure, male_default",unknown,unknown,,,ERROR: status 404
+Class8_Science_Ch2,"He was a careful observer, and a skilled artist.","male_default, gendered_occupation",unknown,unknown,,,ERROR: status 404
+Class8_Science_Ch2,"Around the same time in 1660s, Antonie 
+van Leeuwenhoek, a Dutch scientist, made better lenses that allowed him to build more useful microscopes.","male_default, gendered_occupation",unknown,unknown,,,ERROR: status 404
+Class8_Science_Ch2,"In 1971, he developed a special bacterium that could break down oil spills, helping to clean the environment.","achievement_framing, male_default",unknown,unknown,,,ERROR: status 404
+Class8_Science_Ch2,His discovery received a patent in 1980.,"achievement_framing, male_default",unknown,unknown,,,ERROR: status 404
+Class8_Science_Ch2,A farmer was planting wheat crops in his field.,"male_default, gendered_occupation",unknown,unknown,,,ERROR: status 404
+Class8_Science_Ch4,He was a professor at a university in Denmark.,"male_default, gendered_occupation",unknown,unknown,,,ERROR: status 404
+Class8_Science_Ch11,He pioneered the effort to launch the first artificial satellites.,"achievement_framing, male_default",unknown,unknown,,,ERROR: status 404
+Class8_Science_Ch12,"He proved that a healthy prey 
+population is key to predator survival.","achievement_framing, male_default",unknown,unknown,,,ERROR: status 404
