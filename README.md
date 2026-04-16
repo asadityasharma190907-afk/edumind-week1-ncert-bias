@@ -60,11 +60,8 @@ This project is an early-stage undergraduate effort. The findings must be interp
 3. **Subjective Qualitative Coding:** The thematic clusters derived from open-ended responses were categorized manually. Future iterations would require inter-rater reliability checks to eliminate researcher bias.
 
 ---
-
 ## 🛠️ Tech Stack & Methodology
 
-* **Data Extraction:** `PyPDF2` / Custom Python Scripts
+* **Data Extraction:** Custom Python Scripts (PDF parsing)
 * **Text Analysis:** Rule-Based NLP for pronoun and occupational keyword frequency.
-* **Data Processing:** `pandas` (DataFrames, Cross-tabulation, Cleaning via Regex)
-* **Visualization:** `matplotlib` & `seaborn`
-* **Analysis Augmentation:** Large Language Models (LLMs) used for code-generation and statistical analysis prompt engineering.
+* **Data Processing & Visualization:** AI-Assisted Analysis (LLM Data Interpretation). Prompt engineering was utilized to direct AI to execute Pandas cross-tabulations and generate data visualizations from the raw CSV data.
